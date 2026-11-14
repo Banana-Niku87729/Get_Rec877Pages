@@ -1,0 +1,19 @@
+{
+  "ph_number": "0120994241",
+  "recommend": 0,
+  "genre": [
+    "scam",
+    "distrust",
+    "crime",
+    "business"
+  ],
+  "address": {
+    "postal_code": "463-0025",
+    "prefecture": "愛知県",
+    "city": "名古屋市",
+    "ward": "守山区",
+    "town": "元郷",
+    "block": "2丁目705番地7"
+  },
+  "notes": "バイク買取センターを名乗る詐欺グループ。無断でのチラシ投函や下見の疑いあり。"
+}
